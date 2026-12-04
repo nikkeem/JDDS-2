@@ -123,6 +123,8 @@ textarea:focus-visible {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 10px 20px;
     text-transform: capitalize;
     margin-bottom: 24px;
     font-family: var(--mainFont);
@@ -1317,41 +1319,123 @@ nav a.ativo {
 
 @media (max-width: 768px) {
     body {
-        padding: 10px;
+        padding: 8px;
+        overflow-x: clip;
     }
 
     .folha-jornal {
         width: 100%;
-        padding: 16px;
+        padding: 14px;
     }
 
+    /* Topo (data e links da conta) com espaçamento adequado no celular */
+    .intro {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+        margin-bottom: 18px;
+        font-size: 0.85rem;
+    }
+
+    .intro .acoes {
+        justify-content: center;
+        gap: 8px 16px;
+    }
+
+    /* Banner ajustado para não cortar no celular */
     .header .title {
+        font-size: clamp(1.05rem, 4.6vw, 2.2rem);
         text-shadow: 2px 2px 0 var(--black);
+        line-height: 1.1;
     }
 
     .header .title .word {
-        padding: 6px 10px;
+        flex: 1 1 auto;
+        min-width: 0;
+        padding: 6px 8px;
     }
 
+    .header .title .square {
+        flex: 0 0 clamp(56px, 16vw, 100px);
+        min-height: 54px;
+    }
+
+    .header .title .square::before {
+        width: 74%;
+    }
+
+    .header .title .square img {
+        width: 62%;
+        padding: 2px;
+    }
+
+    .subtitulo-jornal {
+        font-size: clamp(0.78rem, 3vw, 0.98rem);
+        letter-spacing: 0.04em;
+        padding: 12px 4px 4px 4px;
+    }
+
+    /* Menu vertical confortável para toque */
     nav {
         flex-direction: column;
+        margin: 12px 0 22px 0;
     }
 
     nav a {
         border-left: none;
         border-top: 1.5px solid var(--black);
         text-align: center;
+        padding: 12px 16px;
+        font-size: 0.95rem;
     }
 
     nav a:first-child {
         border-top: none;
     }
 
+    /* Tipografia e manchetes sem estourar a tela */
+    .headers {
+        font-size: clamp(1.55rem, 6.5vw, 2.2rem);
+        overflow-wrap: break-word;
+    }
+
+    .sub-header {
+        font-size: clamp(1rem, 3.8vw, 1.25rem);
+        margin: 10px 0 16px 0;
+    }
+
     .headline .content ul,
     .form-grid-duplo,
     .seletor-perfil,
-    .mosaico {
+    .mosaico,
+    .grade-artigos,
+    .metricas-coord,
+    #comunicados {
         grid-template-columns: 1fr;
+    }
+
+    .headline .content ul {
+        grid-gap: 16px;
+        text-align: left;
+    }
+
+    .headline .content ul li:nth-child(2) {
+        padding: 12px 0;
+        border-left: none;
+        border-right: none;
+        border-top: 1.5px solid var(--black);
+        border-bottom: 1.5px solid var(--black);
+    }
+
+    .headline .headline-media .news-img,
+    .sub-headline .content .center-media .news-img {
+        min-height: 220px;
+    }
+
+    .sub-headline .content {
+        text-align: left;
+        grid-gap: 18px;
     }
 
     .coluna-mosaico + .coluna-mosaico {
@@ -1359,17 +1443,76 @@ nav a.ativo {
         padding-left: 0;
     }
 
-    .artigo-jornal.var-subcolunas .texto-subcolunas {
-        column-count: 1;
-    }
-
+    .artigo-jornal.var-subcolunas .texto-subcolunas,
     .colunas-sobre {
         column-count: 1;
     }
+
+    .quadro-comunicados {
+        margin-bottom: 22px;
+        box-shadow: 4px 4px 0 var(--black);
+    }
+
+    #comunicados {
+        padding: 14px;
+    }
+
+    .acoes-edicao-extra {
+        flex-wrap: wrap;
+    }
+
+    .abas-categorias {
+        flex-direction: column;
+    }
+
+    .formulario-box {
+        padding: 18px 14px;
+        box-shadow: 4px 4px 0 var(--black);
+    }
+
+    .formulario-box h2 {
+        font-size: 1.6rem;
+    }
+
+    .coluna-diretrizes {
+        padding: 18px 16px;
+    }
+
+    .controles-foto {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .controle-zoom {
+        justify-content: space-between;
+    }
+
+    .controle-zoom input {
+        flex: 1;
+        width: auto;
+    }
+
+    .modal-content {
+        width: calc(100% - 24px);
+        padding: 24px 18px;
+    }
 }
 
-@media (max-width: 768px) {
-    .grade-artigos, .metricas-coord { grid-template-columns: 1fr; }
-    #comunicados { grid-template-columns: 1fr; }
-    .abas-categorias { flex-direction: column; }
+@media (max-width: 420px) {
+    .folha-jornal {
+        padding: 12px;
+    }
+
+    .header .title {
+        font-size: clamp(0.92rem, 4.3vw, 1.25rem);
+    }
+
+    .header .title .word {
+        padding: 6px 6px;
+    }
+
+    .header .title .square {
+        flex: 0 0 clamp(48px, 15vw, 64px);
+        min-height: 46px;
+    }
 }

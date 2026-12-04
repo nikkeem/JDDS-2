@@ -220,7 +220,7 @@ function montarTopo() {
         : '<a href="cadastro.html">Cadastro / Entrar</a>';
     const link = (arquivo, id, texto) => `<a href="${arquivo}" class="${pagina === id ? 'ativo' : ''}">${texto}</a>`;
     el.innerHTML = `
-        <div class="intro"><span class="date">Edição Especial • 2026 • Desde 1942</span><div class="acoes">${acoes}</div></div>
+        <div class="intro"><span class="date">Edição Especial • 2026 • Desde 2026</span><div class="acoes">${acoes}</div></div>
         <div class="header"><div class="title"><span class="word left">A TRIBUNA</span>
             <div class="square"><img src="JDDS.jpeg" alt="Logo SENAI"></div><span class="word right">DO SENAI</span></div></div>
         <div class="subtitulo-jornal">${esc(subtitulo)}</div>
