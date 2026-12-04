@@ -3,77 +3,71 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tribuna SENAI - Sobre Nós</title>
+    <title>A Tribuna do SENAI - Sobre o Jornal</title>
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body data-pagina="sobre" data-sub="O JORNAL DA COMUNIDADE SENAI">
 
     <div class="folha-jornal">
-        
-        <div class="cabecalho">
-            <h1 class="titulo-jornal">A TRIBUNA DO SENAI</h1>
-            <div class="subtitulo-jornal">EDITORIAL: NOSSA HISTÓRIA E MISSÃO</div>
-        </div>
+        <div id="topo"></div>
 
-        <nav>
-            <a href="index.html">Capa do Dia</a>
-            <a href="alunos.html">Envie: Projetos Estudantis</a>
-            <a href="professores.html">Envie: Pesquisa Docente</a>
-            <a href="sobre.html">Sobre o Jornal</a>
-        </nav>
-
-        <div class="manchete-principal" style="margin-bottom: 10px;">
-            <h1 style="font-size: 3.5rem;">QUEM SOMOS NÓS?</h1>
-            <h2>A história do portal que promete revolucionar a visibilidade acadêmica no estado.</h2>
-        </div>
-
-        <div class="colunas-noticia">
-            <p class="primeira-letra">
-                Fundado com o propósito de dar voz aos futuros profissionais da indústria, "A Tribuna SENAI" é um verdadeiro manifesto acadêmico. Durante anos, observamos projetos geniais, desenvolvidos ao longo de madrugadas nos laboratórios, serem arquivados após a entrega do boletim. Nós decidimos que isso precisava acabar.
-            </p>
-
-            <div class="foto-jornal">
-                <img src="JDDS.jpeg" alt="Selo Oficial SENAI" style="object-fit: contain; filter: none; max-height: 200px; background-color: #fff; padding: 10px;">
-                <div class="legenda">O selo oficial da verdade industrial. Aceite apenas o original.</div>
+        <div class="headline headline-simples">
+            <div class="content">
+                <h1 class="headers">QUEM SOMOS NÓS?</h1>
+                <h6 class="sub-header">A história do portal que conecta alunos e funcionários do SENAI diretamente ao futuro da indústria</h6>
             </div>
+        </div>
 
-            <p>
-                <strong>Nossa Missão:</strong> Servir como a principal ponte entre a genialidade acadêmica e as necessidades reais do mercado de trabalho. Queremos que empresas de grande porte olhem para estas páginas virtuais e encontrem seus próximos engenheiros, programadores, eletrotécnicos e líderes.
-            </p>
+        <div class="lines"></div>
 
-            <p>
-                <strong>Como funciona?</strong> O jornal é alimentado pela própria comunidade. Nas abas de envio, professores e alunos submetem seus achados, invenções e pesquisas. Nossa equipe editorial rigorosa analisa cada submissão, formata para o padrão da Tribuna e publica com o selo de qualidade SENAI.
+        <div class="colunas-sobre">
+            <p class="paragrafo-jornal">
+                Fundado com o propósito de dar voz aos protagonistas da indústria, "A Tribuna do SENAI" é um manifesto tecnológico e educacional. Durante anos, observamos projetos geniais, desenvolvidos nos laboratórios e setores da unidade, ficarem restritos às bancadas. Nós decidimos transformar cada conquista em manchete.
             </p>
 
             <div class="grafico-container">
-                <p style="font-family: Arial, sans-serif; font-weight: bold; font-size: 0.9rem; text-transform: uppercase;">
+                <img class="selo-sobre" src="JDDS.jpeg" alt="Selo Oficial SENAI">
+                <div class="legenda legenda-solta">O selo oficial da verdade industrial.</div>
+            </div>
+
+            <p>
+                <strong>Nossa Missão:</strong> Servir como a principal ponte entre a criatividade dos nossos laboratórios e as demandas reais do mercado de trabalho. Queremos que empresas olhem para estas páginas e encontrem seus próximos engenheiros, técnicos, pesquisadores e líderes.
+            </p>
+
+            <p>
+                <strong>Como funciona?</strong> O jornal é alimentado por toda a comunidade. Alunos e funcionários criam uma conta, enviam seus projetos pela aba <em>Enviar Projeto</em> e a coordenação analisa cada envio antes de publicar na Capa do Dia.
+            </p>
+
+            <div class="grafico-container">
+                <p class="titulo-grafico">
                     CRESCIMENTO DE PROJETOS SUBMETIDOS
                 </p>
-                
+
                 <div class="grafico-barras">
-                    <div class="barra" style="height: 30%;" title="2023">120</div>
-                    <div class="barra" style="height: 55%;" title="2024">185</div>
-                    <div class="barra" style="height: 75%;" title="2025">240</div>
-                    <div class="barra" style="height: 100%; background-color: #c71515;" title="2026">315+</div>
+                    <div class="barra" style="height: 30%;">120</div>
+                    <div class="barra" style="height: 55%;">185</div>
+                    <div class="barra" style="height: 75%;">240</div>
+                    <div class="barra destaque" style="height: 100%;">315+</div>
                 </div>
-                
+
                 <div class="labels-grafico">
                     <span>2023</span>
                     <span>2024</span>
                     <span>2025</span>
                     <span>2026</span>
                 </div>
-                
-                <div class="legenda">Gráfico demonstrativo: Crescimento no volume de publicações acadêmicas estimadas por ano.</div>
+
+                <div class="legenda legenda-solta">Crescimento anual de publicações na plataforma.</div>
             </div>
 
             <p>
-                Seja bem-vindo à vanguarda da tecnologia. Leia, inspire-se e, acima de tudo, invente algo digno de virar a nossa próxima manchete!
+                Seja bem-vindo à vanguarda da tecnologia. Leia, inspire-se e envie seu projeto para virar a nossa próxima manchete!
             </p>
         </div>
 
     </div>
 
+    <script src="script.js"></script>
+
 </body>
 </html>
-<!--Sobre nos-->
